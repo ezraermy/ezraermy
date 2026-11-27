@@ -1,39 +1,72 @@
+# Hi there 👋, I'm Ezra Yehuwalashet
 
-<h2> Hi 👋, I'm Ezra Yehuwalashet :shipit: </h2>
-<img align='right' src="https://media.licdn.com/dms/image/C5612AQEjoSxjae059A/article-cover_image-shrink_600_2000/0/1646131654217?e=2147483647&v=beta&t=0WkS28_nvCoXFGdGf0usPAbFsykV9HTNVx5edpJTYTU" width="280">
-<p><em>Front-end developer at <a href="https://sefedsystems.com/">Sefed Systems</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></em></p>
+### Geophysicist | Full-Stack Developer
 
-## 🌐 Socials: 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ezra-yehuwalashet) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/@ezraermy) 
+I'm passionate about technology, problem-solving, and building meaningful solutions. I enjoy combining scientific thinking with software development to solve real-world problems.
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
-
-``` javascript
-  const ezra = {
-  pronouns: "he/him",
-  code: ["HTML", "CSS", "JavaScript", "Python", "Ruby"],
-  tools: ["React", "Redux", "Next.js", "Rails", "Node.js", "Django", "Styled Components", "Jest", "Webpack"],
-  architecture: ["Microservices", "Event-driven", "Design system pattern", "DRY", "KISS"],
-  techCommunities: {
-    events: "Tech Meetups",
-    network: "LinkedIn",
-    mentor: "Coding Coach"
-  },
-  currentChallenge: "Building the next-generation web application."
-};
-
-```
-
-
-<!-- # 💻 Tech Stack:
-![HTML](https://img.shields.io/badge/html-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/css-%231572B6.svg?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)  ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Vue](https://img.shields.io/badge/vue-%23092E20.svg?style=for-the-badge&logo=vue&logoColor=white)-->
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ezraermy&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ezraermy&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ezraermy&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Currently working as a Front-End Developer at [Sefed Systems](https://sefedsystems.com/).
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ezraermy&icon=0&color=0)](https://visitcount.itsvg.in)
 
+### 🌐 Connect with me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/ezra-yehuwalashet)
+[![Twitter](https://img.shields.io/badge/Twitter-Follow-000000?style=flat-square&logo=x)](https://twitter.com/ezraermy)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/ezraermy)
+
+---
+
+### 👨‍💻 A little about me
+
+```javascript
+const ezra = {
+  background: ["Geophysics", "Software Development"],
+  interests: [
+    "Building web applications",
+    "Problem solving",
+    "Open-source projects",
+    "Continuous learning"
+  ],
+  currentlyFocusedOn: "Building meaningful software solutions",
+  beyondCoding: ["Football", "Books"]
+};
+```
+
+---
+
+### 🛠️ Technologies & Tools
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
+![Rails](https://img.shields.io/badge/Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ezraermy&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ezraermy&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ezraermy&theme=github-dark-blue&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <i>Always learning. Always building. Always exploring.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ezraermy&label=Profile%20Views&color=555555&style=flat-square" />
+</p>
