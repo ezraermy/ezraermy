@@ -4,7 +4,7 @@
 
 I'm passionate about technology, problem-solving, and building meaningful solutions. I enjoy combining scientific thinking with software development to solve real-world problems.
 
-Currently working as a Front-End Developer at [Sefed Systems](https://sefedsystems.com/).
+Currently working as a Geophysicist and Systerm Developer at [Ethiopian Engineering Corporation](https://eec.com.et/).
 
 ---
 
